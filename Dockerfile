@@ -1,4 +1,4 @@
-M rocker/shiny:latest
+FROM rocker/shiny:latest
 
 # copy app into Shiny Server directory
 COPY . /srv/shiny-server/mplight/
