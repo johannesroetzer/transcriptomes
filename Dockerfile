@@ -4,7 +4,7 @@ FROM rocker/shiny:latest
 COPY . /srv/shiny-server/mplight/
 
 # install any extra R packages your app needs
-RUN R -e "install.packages(c(''shinyWidgets','plotfunctions','magicaxis','psych','scales'), repos='https://cloud.r-project.org')"
+RUN R -e "install.packages(c('shinyWidgets','plotfunctions','magicaxis','psych','scales'), repos='https://cloud.r-project.org')"
 
 # expose port
 EXPOSE 3838
